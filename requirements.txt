@@ -1,0 +1,7 @@
+streamlit
+speechrecognition
+pydub
+pandas
+numpy
+scikit-learn
+librosa
